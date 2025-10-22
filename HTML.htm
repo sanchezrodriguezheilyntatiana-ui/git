@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guía Básica de Git y GitHub</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #24292e;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        section {
+            max-width: 900px;
+            background-color: white;
+            margin: 2rem auto;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0366d6;
+            border-bottom: 2px solid #0366d6;
+            padding-bottom: 0.5rem;
+        }
+
+        ul {
+            background-color: #f0f4f8;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+        }
+
+        li {
+            margin-bottom: 0.6rem;
+        }
+
+        strong {
+            color: #24292e;
+        }
+
+        code {
+            display: block;
+            background-color: #eaeef3;
+            padding: 0.7rem;
+            border-radius: 6px;
+            margin: 0.5rem 0;
+            font-family: monospace;
+            color: #d6336c;
+        }
+
+        .command {
+            background-color: #f9fafc;
+            border-left: 4px solid #0366d6;
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 6px;
+        }
+
+        img {
+            display: block;
+            margin: 1rem auto;
+            max-width: 50%;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #24292e;
+            color: white;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Guía Básica de Git y GitHub</h1>
+    </header>
+
+    <section>
+        <h2>Principales comandos de Git</h2>
+        <p>Resumen rápido de los comandos más usados:</p>
+        <ul>
+            <li><strong>git init</strong> — crear un repositorio local.</li>
+            <li><strong>git clone &lt;url&gt;</strong> — clonar un repositorio remoto.</li>
+            <li><strong>git status</strong> — ver el estado de los archivos.</li>
+            <li><strong>git add &lt;archivo|.&gt;</strong> — añadir cambios al área de preparación (staging).</li>
+            <li><strong>git commit -m "mensaje"</strong> — guardar cambios en el historial.</li>
+            <li><strong>git branch</strong> / <strong>git checkout &lt;rama&gt;</strong> — gestionar y cambiar ramas.</li>
+            <li><strong>git merge &lt;rama&gt;</strong> — fusionar una rama en la actual.</li>
+            <li><strong>git pull</strong> / <strong>git push</strong> — traer y enviar cambios al remoto.</li>
+            <li><strong>git log</strong> — ver el historial de commits.</li>
+            <li><strong>git diff</strong> — ver diferencias entre estados.</li>
+        </ul>
+
+        <img src="codigo.png" alt="Ejemplo de comandos Git">
+
+        <h3>Procesos detallados con ejemplos</h3>
+
+        <div class="command">
+            <h4>git init</h4>
+            <p>Inicia un nuevo repositorio:</p>
+            <code>$ mkdir mi-proyecto<br>$ cd mi-proyecto<br>$ git init</code>
+        </div>
+
+        <div class="command">
+            <h4>git clone</h4>
+            <p>Clona un repositorio existente:</p>
+            <code>$ git clone https://github.com/usuario/repositorio.git</code>
+        </div>
+
+        <div class="command">
+            <h4>git add</h4>
+            <p>Añade archivos al staging:</p>
+            <code>$ git add archivo.txt<br>$ git add .</code>
+        </div>
+
+        <div class="command">
+            <h4>git commit</h4>
+            <p>Guarda los cambios en el repositorio:</p>
+            <code>$ git commit -m "Primera versión del proyecto"</code>
+        </div>
+
+        <div class="command">
+            <h4>git branch</h4>
+            <p>Crea y gestiona ramas:</p>
+            <code>$ git branch nueva-funcionalidad<br>$ git checkout nueva-funcionalidad</code>
+        </div>
+
+        <div class="command">
+            <h4>git merge</h4>
+            <p>Fusiona ramas:</p>
+            <code>$ git checkout main<br>$ git merge nueva-funcionalidad</code>
+        </div>
+
+        <div class="command">
+            <h4>git pull / push</h4>
+            <p>Sincroniza con repositorio remoto:</p>
+            <code>$ git pull origin main<br>$ git push origin main</code>
+        </div>
+    </section>
+
+    <footer>
+        <p>Guía creada por <strong>Heilyn Sánchez</strong> — Aprendiendo Git y GitHub 💻</p>
+    </footer>
+</body>
+</html>
